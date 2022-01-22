@@ -40,7 +40,7 @@ Two options:
 <details>
 <summary>Click for pic</summary>
 
-![](https://i.imgur.com/xJHphGk.png)
+![](https://i.imgur.com/xhPnBtB.png)
 
 </details>
 
