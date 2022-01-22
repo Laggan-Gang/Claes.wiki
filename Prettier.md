@@ -1,4 +1,3 @@
-# Prettier
 Prettier is great, because it lets you focus on code instead of formatting - and it ensures that every collaborator adheres to the same standard. Big win.
 
 How to get started:
